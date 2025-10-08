@@ -8,4 +8,8 @@ use Illuminate\Support\Facades\Route;
 //     return $request->user();
 // })->middleware('auth:sanctum');
 
-Route::post('/detect',[NsfwController::class,'detect']);
+Route::post('/detect',[NsfwController::class,'apidetect']);
+
+// Route::get('/phpinfo', function () {
+//     phpinfo();
+// });
